@@ -64,5 +64,126 @@
     "shortcut_answer": 36,
     "shortcut": "Euler formula for every size",
     "source": "Shigley's Mechanical Engineering Design, columns: end conditions, Euler and Johnson formulas"
+  },
+  "p7_follower_load": {
+    "title": "Follower-loaded double pendulum, vanishing damping",
+    "topic": "dynamics and machines",
+    "answer": 410,
+    "unit": "N",
+    "tolerance_type": "rel",
+    "tolerance": 0.002,
+    "shortcut_answer": 584.0,
+    "shortcut": "undamped flutter load",
+    "source": "Kirillov, Nonconservative Stability Problems of Modern Physics; Ziegler (1952)"
+  },
+  "p8_rolling_disk": {
+    "title": "Minimum stable speed of a rolling disk",
+    "topic": "dynamics and machines",
+    "answer": 0.99,
+    "unit": "m/s",
+    "tolerance_type": "rel",
+    "tolerance": 0.003,
+    "shortcut_answer": 1.7155,
+    "shortcut": "missing the rolling constraint term",
+    "source": "Greenwood, Principles of Dynamics"
+  },
+  "p9_planetary_efficiency": {
+    "title": "Efficiency of a reverted planetary reducer",
+    "topic": "dynamics and machines",
+    "answer": 50,
+    "unit": "%",
+    "tolerance_type": "rel",
+    "tolerance": 0.002,
+    "shortcut_answer": 96,
+    "shortcut": "using the fixed-carrier efficiency",
+    "source": "Muller, Epicyclic Drive Trains"
+  },
+  "p10_autofrettage": {
+    "title": "Elastic unloading of a fully plastic cylinder",
+    "topic": "solid mechanics",
+    "answer": 2.2185,
+    "unit": "",
+    "tolerance_type": "rel",
+    "tolerance": 0.002,
+    "shortcut_answer": 2.71828,
+    "shortcut": "guessing e",
+    "source": "Chakrabarty, Theory of Plasticity; Hill, The Mathematical Theory of Plasticity"
+  },
+  "p11_reflected_shock": {
+    "title": "Strong reflected shock pressure ratio",
+    "topic": "fluids",
+    "answer": 8,
+    "unit": "",
+    "tolerance_type": "rel",
+    "tolerance": 0.002,
+    "shortcut_answer": 2,
+    "shortcut": "acoustic doubling",
+    "source": "Anderson, Modern Compressible Flow"
+  },
+  "p12_shell_tube_limit": {
+    "title": "Effectiveness limit of a 1-2 heat exchanger",
+    "topic": "thermal",
+    "answer": 0.5858,
+    "unit": "",
+    "tolerance_type": "abs",
+    "tolerance": 0.001,
+    "shortcut_answer": 1,
+    "shortcut": "assuming pure counterflow",
+    "source": "Bergman et al., Fundamentals of Heat and Mass Transfer"
+  },
+  "p13_eccentric_annulus": {
+    "title": "Flow in a fully eccentric narrow annulus",
+    "topic": "fluids",
+    "answer": 2.5,
+    "unit": "",
+    "tolerance_type": "rel",
+    "tolerance": 0.002,
+    "shortcut_answer": 1,
+    "shortcut": "assuming no change",
+    "source": "White, Viscous Fluid Flow"
+  },
+  "p14_tuned_absorber": {
+    "title": "Fixed-point amplitude of a tuned absorber",
+    "topic": "dynamics and machines",
+    "answer": 10,
+    "unit": "mm",
+    "tolerance_type": "rel",
+    "tolerance": 0.002,
+    "shortcut_answer": 7.2111,
+    "shortcut": "wrong fixed-point formula",
+    "source": "Den Hartog, Mechanical Vibrations"
+  },
+  "p15_self_weight": {
+    "title": "Column buckling under its own weight",
+    "topic": "solid mechanics",
+    "answer": 783.7,
+    "unit": "N",
+    "tolerance_type": "rel",
+    "tolerance": 0.001,
+    "shortcut_answer": 493.48,
+    "shortcut": "doubling the Euler tip load",
+    "source": "Timoshenko and Gere, Theory of Elastic Stability"
+  },
+  "p16_inversion_pressure": {
+    "title": "Maximum Joule-Thomson inversion pressure",
+    "topic": "thermal",
+    "answer": 36,
+    "unit": "MPa",
+    "tolerance_type": "rel",
+    "tolerance": 0.002,
+    "shortcut_answer": 27,
+    "shortcut": "using 6.75 times the critical pressure",
+    "source": "van der Waals inversion curve; source to be confirmed"
+  },
+  "p17_step_bearing": {
+    "title": "Best film ratio for a step bearing",
+    "topic": "fluids",
+    "answer": 1.866,
+    "unit": "",
+    "tolerance_type": "abs",
+    "tolerance": 0.002,
+    "shortcut_answer": 2.1887,
+    "shortcut": "using the tapered bearing optimum",
+    "source": "Hamrock et al., Fundamentals of Fluid Film Lubrication"
   }
 }

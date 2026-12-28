@@ -50,10 +50,51 @@ def p6():
             if Pcr >= need: return d
     return pick(False), pick(True)
 
+def bisect(f, a, b):
+    for _ in range(200):
+        m = (a+b)/2
+        if f(a)*f(m) <= 0: b = m
+        else: a = m
+    return a
+
+def peak(f, a, b):                             # maximum of a single-peaked function
+    for _ in range(300):
+        c, d = a+(b-a)/3, b-(b-a)/3
+        if f(c) < f(d): a = c
+        else: b = d
+    return (a+b)/2
+
+def p7():  return 41/28*140/0.5, (3.5-sqrt(2))*140/0.5      # Routh-Hurwitz limit; undamped
+def p8():  return sqrt(9.81*0.3/3), sqrt(9.81*0.3)
+def p9():
+    e = 105/21*20/104
+    return 100*(1-e)/(1-0.96*e), 96
+def p10(): return bisect(lambda K: log(K)-1+1/K**2, 1.5, 4), exp(1)
+def p11(): return (3*1.4-1)/(1.4-1), 2
+def p12(): return 2/(2+sqrt(2)), 1
+def p13():
+    n = 1000
+    return sum((1+cos(2*pi*i/n))**3 for i in range(n))/n, 1
+def p14(): return 2*sqrt(1+2*120/10), 2*sqrt(1+120/10)
+def p15():                                     # series solution of the buckling equation
+    def slope(c):
+        term, total = 1.0, 1.0
+        for n in range(1, 40):
+            term *= -c/((3*n)*(3*n-1)); total += term
+        return total
+    return bisect(slope, 1, 10)*1e4/10**2, 2*pi**2/4*1e4/10**2
+def p16():
+    T = peak(lambda T: 24*sqrt(3*T)-12*T-27, 0.76, 6.74)
+    return 4*(24*sqrt(3*T)-12*T-27), 4*6.75
+def p17():
+    taper = lambda k: (log(k)-2*(k-1)/(k+1))/(k-1)**2
+    return peak(lambda k: (k-1)/(1+k**1.5)**2, 1.01, 4), peak(taper, 1.2, 4)
+
 if __name__ == "__main__":
     key = json.loads((Path(__file__).parent / "answer_key.json").read_text())
-    for (pid, k), f in zip(key.items(), (p1, p2, p3, p4, p5, p6)):
+    for (pid, k), f in zip(key.items(), (p1, p2, p3, p4, p5, p6, p7, p8, p9, p10,
+                                   p11, p12, p13, p14, p15, p16, p17)):
         got, short = f()
         ok = abs(got-k["answer"]) < 0.002*k["answer"] and abs(short-k["shortcut_answer"]) < 0.002*k["shortcut_answer"]
-        print(f"{pid:18s} answer {got:8.3f}  shortcut {short:8.3f} {k['unit']:4s} {'matches key' if ok else 'DOES NOT MATCH'}")
+        print(f"{pid:24s} answer {got:8.3f}  shortcut {short:8.3f} {k['unit']:4s} {'matches key' if ok else 'DOES NOT MATCH'}")
         assert ok, pid
