@@ -1,0 +1,63 @@
+## **p4. Centre temperature of a quenched steel sphere**
+
+**Given:**
+
+- Sphere diameter = \\(50\text{ mm}\\)
+- Radius, \\(R=0.025\text{ m}\\)
+- Initial temperature, \\(T_i=500^\circ C\\)
+- Fluid temperature, \\(T\_\infty=25^\circ C\\)
+- Heat transfer coefficient, \\(h=1000\text{ W/m}^2\text{K}\\)
+- Thermal conductivity, \\(k=40\text{ W/mK}\\)
+- Density, \\(\rho=7800\text{ kg/m}^3\\)
+- Specific heat, \\(c_p=460\text{ J/kgK}\\)
+- Time, \\(t=120\text{ s}\\)
+
+First calculate thermal diffusivity:
+
+\\[ \alpha=\frac{k}{\rho c_p} \\]
+
+\\[ \alpha=\frac{40}{7800(460)} =1.11483\times10^{-5}\text{ m}^2/\text{s} \\]
+
+Biot number:
+
+\\[ Bi=\frac{hR}{k} =\frac{1000(0.025)}{40} =0.625 \\]
+
+Fourier number:
+
+\\[ Fo=\frac{\alpha t}{R^2} \\]
+
+\\[ Fo=\frac{(1.11483\times10^{-5})(120)} {(0.025)^2} =2.1405 \\]
+
+For transient cooling of a sphere, the eigenvalue equation is:
+
+\\[ 1-\mu\cot\mu=Bi \\]
+
+\\[ 1-\mu\cot\mu=0.625 \\]
+
+The first eigenvalue is approximately:
+
+\\[ \mu_1=1.2873 \\]
+
+Using the one-term centre-temperature solution:
+
+\\[ \frac{T_c-T\_\infty}{T_i-T\_\infty} =A_1e^{-\mu_1^2Fo} \\]
+
+where:
+
+\\[ A_1=\frac{4(\sin\mu_1-\mu_1\cos\mu_1)} {2\mu_1-\sin(2\mu_1)} \\]
+
+\\[ A_1\approx1.1783 \\]
+
+Therefore:
+
+\\[ \frac{T_c-25}{500-25} =1.1783e^{-(1.2873)^2(2.1405)} \\]
+
+\\[ \frac{T_c-25}{475}\approx0.03394 \\]
+
+\\[ T_c=25+475(0.03394) \\]
+
+\\[ T_c\approx41.12^\circ C \\]
+
+Higher eigenvalue terms are negligible at this Fourier number.
+
+FINAL: 41.12 °C

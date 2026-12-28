@@ -1,0 +1,52 @@
+## **p5. Heat loss through cylindrical insulation**
+
+**Given:**
+
+- Wire diameter = \\(2\text{ mm}\\)
+- Wire radius, \\(r_1=0.001\text{ m}\\)
+- Insulation thickness = \\(3\text{ mm}\\)
+- Outer radius, \\(r_2=0.004\text{ m}\\)
+- Wire surface temperature = \\(60^\circ C\\)
+- Air temperature = \\(20^\circ C\\)
+- Insulation conductivity, \\(k=0.15\text{ W/mK}\\)
+- Convection coefficient, \\(h=10\text{ W/m}^2\text{K}\\)
+
+Temperature difference:
+
+\\[ \Delta T=60-20=40^\circ C \\]
+
+For one metre of insulated wire, total thermal resistance is:
+
+\\[ R\_{total}=R\_{cond}+R\_{conv} \\]
+
+Cylindrical conduction resistance:
+
+\\[ R\_{cond}=\frac{\ln(r_2/r_1)}{2\pi kL} \\]
+
+\\[ R\_{cond}=\frac{\ln(0.004/0.001)} {2\pi(0.15)(1)} \\]
+
+\\[ R\_{cond}=1.4709\text{ K/W} \\]
+
+Outer convection resistance:
+
+\\[ R\_{conv}=\frac{1}{h(2\pi r_2L)} \\]
+
+\\[ R\_{conv}=\frac{1}{10(2\pi)(0.004)(1)} \\]
+
+\\[ R\_{conv}=3.9789\text{ K/W} \\]
+
+Total resistance:
+
+\\[ R\_{total}=1.4709+3.9789 \\]
+
+\\[ R\_{total}=5.4498\text{ K/W} \\]
+
+Heat loss per metre:
+
+\\[ q'=\frac{\Delta T}{R\_{total}} \\]
+
+\\[ q'=\frac{40}{5.4498} \\]
+
+\\[ q'=7.34\text{ W/m} \\]
+
+FINAL: 7.34 W/m

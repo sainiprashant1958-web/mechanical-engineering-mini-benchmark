@@ -1,0 +1,54 @@
+## **p2. Normal stress at the inner fibre of a curved bar**
+
+**Given:**
+
+- Inner radius, \\(r_i=50\text{ mm}\\)
+- Outer radius, \\(r_o=110\text{ mm}\\)
+- Width, \\(b=25\text{ mm}\\)
+- Load, \\(P=20\text{ kN}=20,000\text{ N}\\)
+
+Cross-sectional area:
+
+\\[ A=25(110-50)=1500\text{ mm}^2 \\]
+
+Centroidal radius:
+
+\\[ \bar r=\frac{50+110}{2}=80\text{ mm} \\]
+
+Neutral-axis radius for a rectangular curved bar:
+
+\\[ r_n=\frac{r_o-r_i}{\ln(r_o/r_i)} \\]
+
+\\[ r_n=\frac{60}{\ln(110/50)} =76.098\text{ mm} \\]
+
+Distance between centroidal and neutral axes:
+
+\\[ e=\bar r-r_n =80-76.098=3.902\text{ mm} \\]
+
+Since the load line passes through the centre of curvature:
+
+\\[ M=P\bar r \\]
+
+\\[ M=20,000(80)=1,600,000\text{ Nmm} \\]
+
+Using the curved-beam stress equation, with the opening action producing tensile bending stress at the inner fibre:
+
+\\[ \sigma_i=\frac{P}{A} +\frac{M}{Ae}\left(\frac{r_n}{r_i}-1\right) \\]
+
+Direct stress:
+
+\\[ \frac{P}{A}=\frac{20,000}{1500} =13.333\text{ MPa} \\]
+
+Bending stress:
+
+\\[ =\frac{1,600,000}{1500(3.902)} \left(\frac{76.098}{50}-1\right) \\]
+
+\\[ =142.68\text{ MPa} \\]
+
+Therefore:
+
+\\[ \sigma_i=13.333+142.68 \\]
+
+\\[ =156.02\text{ MPa} \\]
+
+FINAL: 156.02 MPa

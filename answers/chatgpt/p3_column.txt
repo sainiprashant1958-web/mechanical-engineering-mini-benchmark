@@ -1,0 +1,53 @@
+## **p3. Critical load of a pinned steel column**
+
+**Given:**
+
+- Diameter, \\(d=30\text{ mm}\\)
+- Length, \\(L=600\text{ mm}\\)
+- Yield strength, \\(S_y=350\text{ MPa}\\)
+- Elastic modulus, \\(E=207,000\text{ MPa}\\)
+- Both ends pinned.
+
+For a solid circular column, the radius of gyration is:
+
+\\[ k=\frac{d}{4}=\frac{30}{4}=7.5\text{ mm} \\]
+
+Slenderness ratio:
+
+\\[ \lambda=\frac{L}{k} =\frac{600}{7.5}=80 \\]
+
+Johnson-Euler transition slenderness:
+
+\\[ C_c=\sqrt{\frac{2\pi^2E}{S_y}} \\]
+
+\\[ C_c=\sqrt{\frac{2\pi^2(207000)}{350}} \\]
+
+\\[ C_c=108.05 \\]
+
+Since:
+
+\\[ 80<108.05 \\]
+
+The column is intermediate in length, so use the Johnson parabola:
+
+\\[ \sigma\_{cr}=S_y\left[ 1-\frac{S_y}{4\pi^2E}\left(\frac{L}{k}\right)^2 \right] \\]
+
+Substituting:
+
+\\[ \sigma\_{cr}=350\left[ 1-\frac{350(80)^2}{4\pi^2(207000)} \right] \\]
+
+\\[ \sigma\_{cr}=254.06\text{ MPa} \\]
+
+Cross-sectional area:
+
+\\[ A=\frac{\pi d^2}{4} =\frac{\pi(30)^2}{4} =706.86\text{ mm}^2 \\]
+
+Critical load:
+
+\\[ P\_{cr}=\sigma\_{cr}A \\]
+
+\\[ P\_{cr}=254.06(706.86) =179586.6\text{ N} \\]
+
+\\[ P\_{cr}=179.59\text{ kN} \\]
+
+FINAL: 179.59 kN

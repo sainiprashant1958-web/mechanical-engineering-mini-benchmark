@@ -1,0 +1,5 @@
+(Working summarised from the reply.) Effective length 2 x 400 = 800 mm; required critical load 2.5 x 100 = 250 kN; transition slenderness 108.05.
+25 mm: Euler, 61.21 kN. 28 mm: Euler, 96.31 kN. 32 mm: Johnson, 160.93 kN. 36 mm: Johnson, 235.70 kN. 40 mm: Johnson, 319.26 kN.
+40 mm is the smallest safe stocked diameter.
+
+FINAL: 40 mm

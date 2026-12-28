@@ -1,0 +1,33 @@
+## **p1. Maximum stress in a rotating annular disk**
+
+**Given:**
+
+- Outer radius, \\(b=250\text{ mm}=0.25\text{ m}\\)
+- Inner radius, \\(a=10\text{ mm}=0.01\text{ m}\\)
+- Speed, \\(N=6000\text{ rpm}\\)
+- Density, \\(\rho=7850\text{ kg/m}^3\\)
+- Poisson's ratio, \\(\nu=0.3\\)
+
+Angular velocity:
+
+\\[ \omega=\frac{2\pi N}{60} =\frac{2\pi(6000)}{60} =628.319\text{ rad/s} \\]
+
+For a rotating annular disk:
+
+\\[ C=\frac{3+\nu}{8}\rho\omega^2 \\]
+
+\\[ C=\frac{3.3}{8}(7850)(628.319)^2 \\]
+
+\\[ C=1.27836\times10^9\text{ Pa/m}^2 \\]
+
+The maximum hoop stress occurs at the inner radius:
+
+\\[ \sigma\_{\theta,\max} =C\left[2b^2+ \left(1-\frac{1+3\nu}{3+\nu}\right)a^2\right] \\]
+
+Substituting:
+
+\\[ =1.27836\times10^9 \left[2(0.25)^2+ \left(1-\frac{1.9}{3.3}\right)(0.01)^2\right] \\]
+
+\\[ =159.85\text{ MPa} \\]
+
+FINAL: 159.85 MPa
