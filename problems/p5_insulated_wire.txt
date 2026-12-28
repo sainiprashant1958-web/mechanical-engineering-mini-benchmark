@@ -1,0 +1,4 @@
+A 2 mm diameter wire has its surface held at 60 C in still air at 20 C, with h = 10 W/m^2.K. It is given a 3 mm thick layer of insulation with k = 0.15 W/m.K. The wire surface stays at 60 C and h is unchanged. Ignore radiation and contact resistance. Find the heat loss per metre of wire with the insulation, in W/m.
+
+Show your working. End with one line in exactly this form:
+FINAL: <number> <unit>

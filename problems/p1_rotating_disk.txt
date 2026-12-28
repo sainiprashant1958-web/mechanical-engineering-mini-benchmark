@@ -1,0 +1,4 @@
+A flat steel disk of uniform thickness has an outer radius of 250 mm and a central hole of radius 10 mm. It spins at 6000 rpm. Density is 7850 kg/m^3 and Poisson's ratio is 0.3. Assume plane stress, with the hole edge and the outer edge both free of load. Find the maximum stress in the disk, in MPa.
+
+Show your working. End with one line in exactly this form:
+FINAL: <number> <unit>

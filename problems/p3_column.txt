@@ -1,0 +1,4 @@
+A solid round steel rod is 30 mm in diameter and 600 mm long. It is pinned at both ends and loaded centrally. Yield strength is 350 MPa and elastic modulus is 207 GPa. Find the critical load, in kN. Where the column is of intermediate length, use the Johnson parabola.
+
+Show your working. End with one line in exactly this form:
+FINAL: <number> <unit>

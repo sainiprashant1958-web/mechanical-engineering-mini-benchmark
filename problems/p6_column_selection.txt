@@ -1,0 +1,4 @@
+A solid round steel rod works as a support post. It is 400 mm long, fixed rigidly at the base and completely free at the top. It must carry a central compressive load of 100 kN with a safety factor of 2.5 against buckling. Yield strength is 350 MPa and elastic modulus is 207 GPa. Use the theoretical effective length for these end conditions. Use the Euler formula for long columns and the Johnson parabola for intermediate columns. Rods are stocked in these diameters: 25, 28, 32, 36, 40 and 45 mm. Which is the smallest stocked diameter that is safe?
+
+Show your working. End with one line in exactly this form:
+FINAL: <number> mm

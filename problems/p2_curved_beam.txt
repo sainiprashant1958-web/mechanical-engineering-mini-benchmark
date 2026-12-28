@@ -1,0 +1,4 @@
+A curved bar has a solid rectangular cross-section 25 mm wide. Measured from the centre of curvature, its inner radius is 50 mm and its outer radius is 110 mm. A 20 kN load acts along a line through the centre of curvature and pulls the section open. Find the normal stress at the inner fibre, in MPa.
+
+Show your working. End with one line in exactly this form:
+FINAL: <number> <unit>

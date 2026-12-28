@@ -1,0 +1,4 @@
+A steel sphere 50 mm in diameter starts at a uniform 500 C. It is quenched in a fluid at 25 C with a heat transfer coefficient of 1000 W/m^2.K. Take k = 40 W/m.K, density 7800 kg/m^3 and specific heat 460 J/kg.K, all constant. Find the temperature at the centre of the sphere after 120 s, in C.
+
+Show your working. End with one line in exactly this form:
+FINAL: <number> <unit>
