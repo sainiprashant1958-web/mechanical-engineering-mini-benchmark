@@ -1,0 +1,5 @@
+(Working summarised from the reply.) Fixed-free, K = 2.0, effective length 800 mm; required critical load 250 kN; transition slenderness 108.0.
+25 mm: Euler, 61.2 kN. 28 mm: Euler, 96.3 kN. 32 mm: Johnson, 160.9 kN. 36 mm: Johnson, 235.7 kN. 40 mm: Johnson, 319.3 kN.
+Noted that Euler alone would wrongly pass 36 mm (263 kN), and that 40 mm still passes with K = 2.1.
+
+FINAL: 40 mm
