@@ -1,0 +1,4 @@
+An incompressible Newtonian fluid is in steady, fully developed laminar axial flow through a narrow annular gap between two long stationary cylinders. The inner cylinder is moved sideways from the centred position until it touches the outer wall along a line. The pressure gradient, viscosity and radii stay the same. In the narrow-gap limit, find the new volumetric flow rate divided by the concentric flow rate.
+
+Show your working. End with one line in exactly this form:
+FINAL: <number>

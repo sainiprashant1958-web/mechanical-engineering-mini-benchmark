@@ -1,0 +1,4 @@
+A well-insulated heat exchanger with one shell pass and two tube passes runs at steady state with equal heat capacity rates, constant overall heat transfer coefficient, constant fluid properties and no phase change. The shell fluid is well mixed at every cross-section. Find the limit of its effectiveness, as a fraction, when NTU tends to infinity. Give three significant figures.
+
+Show your working. End with one line in exactly this form:
+FINAL: <number>

@@ -1,0 +1,4 @@
+Two rigid, massless links of equal length 0.50 m are pinned end to end in a horizontal, gravity-free plane. Link 1 is pinned to a fixed base. A point mass of 2.0 kg sits at the middle hinge and a point mass of 1.0 kg at the free tip. Each hinge has a linear torsional spring of stiffness 140 N.m/rad and a linear viscous damper of equal coefficient b > 0. The base hinge resists the absolute rotation of link 1 and the middle hinge resists the relative rotation of the links. A constant compressive follower force P pushes on the free tip along the axis of link 2, toward the middle hinge. Find the limiting critical load for linear dynamic stability of the straight position as b tends to zero from above, in N.
+
+Show your working. End with one line in exactly this form:
+FINAL: <number> N

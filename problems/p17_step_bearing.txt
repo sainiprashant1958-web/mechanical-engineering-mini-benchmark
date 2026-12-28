@@ -1,0 +1,4 @@
+An infinitely wide, rigid, parallel-step slider bearing of fixed total length runs in steady, isothermal, laminar flow with an incompressible Newtonian lubricant of constant viscosity, fixed sliding speed, zero ambient pressure at both ends and a fixed outlet film thickness h0. The inlet film thickness h1 > h0 and the step position can both be chosen freely to maximise the load capacity per unit width. Find the optimal ratio h1/h0. Give four significant figures.
+
+Show your working. End with one line in exactly this form:
+FINAL: <number>

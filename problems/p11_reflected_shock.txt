@@ -1,0 +1,4 @@
+A planar normal shock moves into a stationary ideal gas with constant specific heat ratio 1.4, raising the static pressure behind it to P2. It hits a stationary rigid end wall head-on, bringing the gas behind the reflected shock to rest at static pressure P5. Ignore real-gas and viscous effects. Find the limit of P5/P2 as the incident shock becomes infinitely strong.
+
+Show your working. End with one line in exactly this form:
+FINAL: <number>

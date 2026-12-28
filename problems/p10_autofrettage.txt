@@ -1,0 +1,4 @@
+A long thick-walled cylinder of inner radius a and outer radius b is made of an isotropic, elastic-perfectly plastic material that follows the Tresca criterion, with equal yield strength in tension and compression, no strain hardening and no Bauschinger effect. Internal pressure is raised until the entire wall just becomes plastic, and is then dropped to zero. Find the largest ratio b/a for which unloading stays elastic, with no reverse yielding at the bore. Give three significant figures.
+
+Show your working. End with one line in exactly this form:
+FINAL: <number>

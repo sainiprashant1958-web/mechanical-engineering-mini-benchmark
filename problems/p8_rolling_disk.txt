@@ -1,0 +1,4 @@
+A uniform thin circular rigid disk of radius 0.30 m rolls upright in a straight line without slipping on a flat horizontal surface, with g = 9.81 m/s^2. Ignore air drag and rolling resistance. Find the minimum steady forward speed of the disk's centre needed for the upright motion to stay linearly stable against small lean disturbances, in m/s. Give three significant figures.
+
+Show your working. End with one line in exactly this form:
+FINAL: <number> m/s

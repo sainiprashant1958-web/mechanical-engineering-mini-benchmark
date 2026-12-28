@@ -1,0 +1,4 @@
+A reverted compound planetary reducer has a fixed internal ring gear 1 with 105 teeth, an output internal ring gear 2 with 104 teeth, and a compound planet with 21 teeth meshing with ring 1, rigidly attached to 20 teeth meshing with ring 2. All gears have the same module. Power enters at the planet carrier and leaves from ring 2. With the carrier held stationary, the efficiency of the gear train between the two rings is 0.96. Ignore bearing and windage losses. Find the overall efficiency of the reducer in steady forward drive, in %.
+
+Show your working. End with one line in exactly this form:
+FINAL: <number> %

@@ -1,0 +1,4 @@
+A straight, uniform, linearly elastic vertical column is fixed at the bottom and free at the top. Its height is 10 m and its bending stiffness EI is 1.0 x 10^4 N.m^2. There is no load on the top end. Ignore shear deformation. Find the critical total self-weight, uniformly distributed along the height, at which it first buckles, in N. Give four significant figures.
+
+Show your working. End with one line in exactly this form:
+FINAL: <number> N

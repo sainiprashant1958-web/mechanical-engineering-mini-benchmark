@@ -1,0 +1,4 @@
+An undamped primary mass of 120 kg on a spring is driven by a harmonic force that would produce a static deflection of 2.0 mm. A viscously damped absorber of mass 10 kg is attached to it by a spring and a parallel damper. The absorber spring is chosen so that the primary mass has the same steady-state amplitude at the two excitation frequencies where the response does not depend on the absorber damping. Find that amplitude, in mm.
+
+Show your working. End with one line in exactly this form:
+FINAL: <number> mm

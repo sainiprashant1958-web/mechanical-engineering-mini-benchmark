@@ -1,0 +1,4 @@
+A gas follows the van der Waals equation of state with critical pressure 4.0 MPa and critical temperature 150 K. Find the pressure above which steady Joule-Thomson throttling always warms the gas, whatever the starting temperature, in MPa.
+
+Show your working. End with one line in exactly this form:
+FINAL: <number> MPa
